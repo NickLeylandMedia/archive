@@ -1,0 +1,36 @@
+{
+  "name": "frontend-v2",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@portabletext/react": "^3.0.11",
+    "@sanity/client": "^6.8.6",
+    "@sanity/image-url": "^1.0.2",
+    "@types/react-syntax-highlighter": "^15.5.11",
+    "detect-it": "^4.0.1",
+    "groq": "^3.20.1",
+    "next": "14.0.3",
+    "react": "^18.2.0",
+    "react-code-blocks": "^0.1.5",
+    "react-dom": "^18.2.0",
+    "react-icons": "^4.12.0",
+    "react-syntax-highlighter": "^15.5.0",
+    "recoil": "^0.7.7",
+    "sass": "^1.69.5",
+    "shiki": "^0.14.6"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "eslint": "^8",
+    "eslint-config-next": "14.0.3",
+    "typescript": "^5"
+  }
+}

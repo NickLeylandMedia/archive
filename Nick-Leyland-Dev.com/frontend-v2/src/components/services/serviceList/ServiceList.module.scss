@@ -1,0 +1,71 @@
+@import "../../../styles/responsive.scss";
+@import "../../../styles/modules/buttons";
+@import "../../../styles/modules/links";
+
+.ServiceList {
+  width: 100%;
+  min-height: 100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+
+  @include md {
+    width: 90%;
+  }
+}
+
+.serviceBox {
+  display: flex;
+  flex-direction: column;
+  padding: 60px 0;
+  margin: 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 90%;
+
+  &:nth-child(2) {
+    flex-direction: column-reverse;
+  }
+
+  @include lg {
+    flex-direction: row;
+    width: 60%;
+
+    &:nth-child(2) {
+      flex-direction: row;
+    }
+  }
+}
+
+.serviceText {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 0 20px;
+  width: 90%;
+  text-align: center;
+
+  a {
+    width: 300px;
+    margin: 15px auto;
+  }
+
+  @include lg {
+    width: 50%;
+  }
+}
+
+.imageBox {
+  height: 300px;
+  width: 300px;
+  border-radius: 30px;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.serviceButton {
+  @include roundedLink($orange, white);
+}
